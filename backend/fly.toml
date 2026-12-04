@@ -1,7 +1,6 @@
 # fly.toml app configuration file generated for cat-tracker-home on 2025-07-30T08:29:15Z
 #
 # See https://fly.io/docs/reference/configuration/ for information about how to use this file.
-#
 
 app = 'cat-tracker-home'
 primary_region = 'fra'
